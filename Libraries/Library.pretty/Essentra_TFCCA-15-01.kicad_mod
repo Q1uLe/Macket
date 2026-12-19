@@ -1,0 +1,152 @@
+(footprint "Essentra_TFCCA-15-01"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "H1"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6d8f21e9-a15d-48f9-a0dd-c9d28cab1cce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MountingHole"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "fef4cb04-cf59-4ee6-be74-5e79d0a5fac3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "92c622ea-ed74-4ef9-be7a-7baa6efd877b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Mounting Hole without connection"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b36aea39-ed8e-4b8f-8520-121f25bfda0d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "MountingHole*")
+	(sheetname "/АЦП/")
+	(sheetfile "ацп.kicad_sch")
+	(attr board_only exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5 -11.55)
+		(end -5 -2.45)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4c13d79a-dd11-4503-a5f5-5c10403a651d")
+	)
+	(fp_line
+		(start 5 -11.55)
+		(end 5 -2.45)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7f9df56e-a4cd-43b4-8a84-23e0fd529a8f")
+	)
+	(fp_rect
+		(start -16.25 -11.55)
+		(end 16.25 -2.45)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1d1ba458-97e6-4b6f-aef6-5548bf3d4fae")
+	)
+	(fp_rect
+		(start -17 -12.5)
+		(end 17 -1.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4f1522f1-b941-469c-aa3c-77776522e282")
+	)
+	(fp_text user "FFC 10 mm"
+		(at 0 -7 0)
+		(layer "Dwgs.User")
+		(uuid "58f0fa47-f2b4-4b24-9a20-2d0750f3b826")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3e64f681-548e-4115-b37b-005957af6b5c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -7.5 -7)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "c3247847-528c-4631-91ea-6bb6bd37e743")
+	)
+	(pad "" np_thru_hole circle
+		(at 7.5 -7)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "6961e4fb-b1e2-4b7a-a2c5-cfa61113fc28")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/10035948.stp"
+		(offset
+			(xyz -16 2.5 1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "2026-11-17_20-33-32") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ADP7118AUJZ-3-3-R7/KiCADv6/2026-11-17_20-33-32.kicad_sym") (options "") (descr ""))
+	(lib (name "New_Library") (type "KiCad") (uri "${KIPRJMOD}/Libraries/libs/New_Library.kicad_sym") (options "") (descr ""))
+	(lib (name "lcsc_imported") (type "KiCad") (uri "${KIPRJMOD}/Libraries/libs/lcsc/symbols/lcsc_imported.kicad_sym") (options "") (descr ""))
+	(lib (name "lcsc_imported_new") (type "KiCad") (uri "${KIPRJMOD}/libs/lcsc/symbols/lcsc_imported.kicad_sym") (options "") (descr ""))
+)
